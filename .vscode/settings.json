@@ -1,0 +1,31 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Day 1",
+            "group": "geeks",
+            "database": "task_management",
+            "username": "postgres",
+            "password": "Anzv10475"
+        },
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "previewLimit": 50,
+            "server": "ep-rough-art-a20pkppa-pooler.eu-central-1.aws.neon.tech",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "geeks",
+            "group": "neon1",
+            "database": "neondb",
+            "username": "neondb_owner",
+            "password": "npg_u6QVqCn4pWMj"
+        }
+    ]
+}
